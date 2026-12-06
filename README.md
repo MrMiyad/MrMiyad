@@ -53,16 +53,3 @@ A desktop application for managing driving license services, built with C# and o
 
 🔗 [View Repository](https://github.com/MrMiyad/DVLD-Project)
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MrMiyad&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MrMiyad&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-### 💡 "Keep learning, keep building, and never stop improving."
-
-Thanks for visiting my profile! 😊
