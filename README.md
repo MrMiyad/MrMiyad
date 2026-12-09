@@ -53,3 +53,7 @@ A desktop application for managing driving license services, built with C# and o
 
 🔗 [View Repository](https://github.com/MrMiyad/DVLD-Project)
 
+### 4. Bank Management System
+My first project using Object-Oriented Programming (OOP) in C++. I built it to practice the concepts I was learning, including classes and objects, encapsulation, inheritance, constructors, and file handling. The application includes client and user management, banking transactions, money transfers, and currency exchange.
+
+🔗 [View Repository](https://github.com/MrMiyad/Bank-System)
